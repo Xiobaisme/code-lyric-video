@@ -1,0 +1,23 @@
+{
+  "_comment": "Noir: hitam-putih minimalis, aksen merah tipis.",
+  "bg_stops": [[0.0, "#0a0a0c"], [0.5, "#101013"], [0.8, "#17171b"], [1.0, "#1f1a1c"]],
+  "edge": "#030304",
+  "band_fill": "#2a2a30",
+  "band_border": "#e5484d",
+  "decl": "#e5484d",
+  "name": "#d8d8e0",
+  "keyword": "#ffffff",
+  "string": "#ececf2",
+  "punct": "#8a8a96",
+  "cursor": "#ffffff",
+  "lineno_dim": "#555560",
+  "lineno_active": "#e5484d",
+  "wave": "#c9c9d3",
+  "wave_hot": "#e5484d",
+  "progress": "#e5484d",
+  "track": "#33333a",
+  "particles": ["#ffffff", "#e5484d", "#8a8a96"],
+  "watermark": "#8a8a96",
+  "prompt_user": "#e5484d",
+  "prompt_path": "#c9c9d3"
+}

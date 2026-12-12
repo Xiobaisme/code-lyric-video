@@ -1,0 +1,23 @@
+{
+  "_comment": "Ocean: biru laut dalam dengan kilau cyan.",
+  "bg_stops": [[0.0, "#03102a"], [0.5, "#04204a"], [0.8, "#063a6a"], [1.0, "#0a5a8a"]],
+  "edge": "#020918",
+  "band_fill": "#0e4a7a",
+  "band_border": "#5fd4ff",
+  "decl": "#8fb4ff",
+  "name": "#5fd4ff",
+  "keyword": "#7ff0ff",
+  "string": "#eaf8ff",
+  "punct": "#7fa6c8",
+  "cursor": "#fff2a8",
+  "lineno_dim": "#4a76a0",
+  "lineno_active": "#5fd4ff",
+  "wave": "#2fb8f0",
+  "wave_hot": "#8fe6ff",
+  "progress": "#5fd4ff",
+  "track": "#12406a",
+  "particles": ["#7ff0ff", "#5fd4ff", "#8fb4ff"],
+  "watermark": "#7fa6c8",
+  "prompt_user": "#7ff0ff",
+  "prompt_path": "#8fb4ff"
+}

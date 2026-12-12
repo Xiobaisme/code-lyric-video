@@ -1,0 +1,23 @@
+{
+  "_comment": "Aurora: langit malam kutub, hijau teal ke ungu, kilau mint.",
+  "bg_stops": [[0.0, "#06142b"], [0.45, "#0a2a3d"], [0.8, "#0f4a4a"], [1.0, "#1b2d5c"]],
+  "edge": "#030a18",
+  "band_fill": "#14504f",
+  "band_border": "#4ff0b7",
+  "decl": "#b79bff",
+  "name": "#6ee7ff",
+  "keyword": "#5cffc4",
+  "string": "#eafff8",
+  "punct": "#8fb7c9",
+  "cursor": "#d9ff8f",
+  "lineno_dim": "#4a7894",
+  "lineno_active": "#4ff0b7",
+  "wave": "#2fe0a8",
+  "wave_hot": "#9b7bff",
+  "progress": "#4ff0b7",
+  "track": "#1f4a5a",
+  "particles": ["#4ff0b7", "#9b7bff", "#6ee7ff"],
+  "watermark": "#7fa8b8",
+  "prompt_user": "#5cffc4",
+  "prompt_path": "#9b7bff"
+}

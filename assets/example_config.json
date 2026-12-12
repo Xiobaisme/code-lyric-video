@@ -1,0 +1,38 @@
+{
+  "title": "pulang",
+  "handle": "@akunmu",
+  "theme": "ember",
+  "audio": null,
+  "audio_offset": 0.0,
+  "stanzas": [
+    {
+      "keyword": "rain",
+      "start": 0.2,
+      "lines": [
+        {"text": "Hujan turun pelan di jendela", "start": 0.9, "end": 3.0},
+        {"text": "seperti ketukan yang kau tinggalkan", "start": 3.0, "end": 5.2}
+      ]
+    },
+    {
+      "keyword": "walk",
+      "lines": [
+        {"text": "Kususuri jalan yang basah", "start": 6.2, "end": 8.0},
+        {"text": "tanpa tahu ke mana arah", "start": 8.0, "end": 9.8}
+      ]
+    },
+    {
+      "keyword": "lamp",
+      "lines": [
+        {"text": "Satu lampu di ujung gang", "start": 10.8, "end": 12.5},
+        {"text": "masih menyala untukku pulang", "start": 12.5, "end": 14.6}
+      ]
+    },
+    {
+      "keyword": "stay",
+      "lines": [
+        {"text": "Biar malam tak lagi sepi", "start": 15.4, "end": 17.2},
+        {"text": "kau tinggal di setiap bait ini", "start": 17.2, "end": 19.6}
+      ]
+    }
+  ]
+}

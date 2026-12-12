@@ -1,0 +1,21 @@
+{
+  "_comment": "Alternatif: malam kota, cyan + magenta.",
+  "bg_stops": [[0.0, "#0a0f2e"], [0.5, "#0b1030"], [0.8, "#1c1038"], [1.0, "#2a0f3a"]],
+  "edge": "#05071a",
+  "band_fill": "#1c2a5a",
+  "band_border": "#22d3ee",
+  "decl": "#ff5fd2",
+  "name": "#7dd3fc",
+  "keyword": "#5eead4",
+  "string": "#f5f0ff",
+  "punct": "#9aa3d6",
+  "cursor": "#fef08a",
+  "lineno_dim": "#5b6bb0",
+  "lineno_active": "#ff5fd2",
+  "wave": "#22d3ee",
+  "wave_hot": "#ff5fd2",
+  "progress": "#22d3ee",
+  "track": "#2a3568",
+  "particles": ["#22d3ee", "#ff5fd2", "#a78bfa"],
+  "watermark": "#8a93c8"
+}

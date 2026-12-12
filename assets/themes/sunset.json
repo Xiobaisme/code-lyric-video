@@ -1,0 +1,23 @@
+{
+  "_comment": "Sunset: senja jingga-merah muda ke ungu tua.",
+  "bg_stops": [[0.0, "#2a1245"], [0.45, "#5a1f5e"], [0.8, "#b0405a"], [1.0, "#e07a3c"]],
+  "edge": "#16082a",
+  "band_fill": "#7a2c58",
+  "band_border": "#ffb15c",
+  "decl": "#ff8fb8",
+  "name": "#ffd08a",
+  "keyword": "#ffc76b",
+  "string": "#fff3e0",
+  "punct": "#d9a6c8",
+  "cursor": "#fff2a8",
+  "lineno_dim": "#a56a9a",
+  "lineno_active": "#ffb15c",
+  "wave": "#ff9a4a",
+  "wave_hot": "#ff5f8f",
+  "progress": "#ffb15c",
+  "track": "#6a2f5a",
+  "particles": ["#ffd08a", "#ff8fb8", "#ffb15c"],
+  "watermark": "#d9a6c8",
+  "prompt_user": "#ffd08a",
+  "prompt_path": "#ff8fb8"
+}

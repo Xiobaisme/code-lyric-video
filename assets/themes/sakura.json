@@ -1,0 +1,23 @@
+{
+  "_comment": "Sakura: malam plum dengan aksen merah muda lembut.",
+  "bg_stops": [[0.0, "#1f1030"], [0.5, "#2c1538"], [0.8, "#47203f"], [1.0, "#5a2a44"]],
+  "edge": "#12081d",
+  "band_fill": "#5e2a4a",
+  "band_border": "#ff9ec7",
+  "decl": "#ffb3d6",
+  "name": "#c9a8ff",
+  "keyword": "#ff9ec7",
+  "string": "#fff0f6",
+  "punct": "#b89bc4",
+  "cursor": "#fff0a8",
+  "lineno_dim": "#8a6aa0",
+  "lineno_active": "#ff9ec7",
+  "wave": "#ff7fb3",
+  "wave_hot": "#c9a8ff",
+  "progress": "#ff9ec7",
+  "track": "#552a4a",
+  "particles": ["#ffc2dc", "#ff9ec7", "#c9a8ff"],
+  "watermark": "#b89bc4",
+  "prompt_user": "#ffb3d6",
+  "prompt_path": "#c9a8ff"
+}

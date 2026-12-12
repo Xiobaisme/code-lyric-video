@@ -1,0 +1,21 @@
+{
+  "_comment": "Alternatif: hitam-hijau ala terminal, kalem untuk lagu sendu.",
+  "bg_stops": [[0.0, "#07110f"], [0.5, "#08130f"], [0.8, "#0d1c16"], [1.0, "#10241a"]],
+  "edge": "#030806",
+  "band_fill": "#12332a",
+  "band_border": "#34d399",
+  "decl": "#c4b5fd",
+  "name": "#86efac",
+  "keyword": "#6ee7b7",
+  "string": "#e7f5ea",
+  "punct": "#8aa89a",
+  "cursor": "#fde68a",
+  "lineno_dim": "#4f7a68",
+  "lineno_active": "#34d399",
+  "wave": "#34d399",
+  "wave_hot": "#a7f3d0",
+  "progress": "#34d399",
+  "track": "#1f3a30",
+  "particles": ["#6ee7b7", "#fde68a", "#93c5fd"],
+  "watermark": "#6f9484"
+}

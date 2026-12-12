@@ -1,0 +1,21 @@
+{
+  "_comment": "Tema default, diambil dari video referensi: indigo gelap di atas, bara oranye-merah di bawah.",
+  "bg_stops": [[0.0, "#170f34"], [0.5, "#180c2c"], [0.8, "#321a2c"], [1.0, "#33161b"]],
+  "edge": "#0e0723",
+  "band_fill": "#582b36",
+  "band_border": "#b4502c",
+  "decl": "#b36ad9",
+  "name": "#5db7f0",
+  "keyword": "#61c9fe",
+  "string": "#f1e3c4",
+  "punct": "#a39ec0",
+  "cursor": "#fdeea6",
+  "lineno_dim": "#7a6eaa",
+  "lineno_active": "#d64c3c",
+  "wave": "#e2651f",
+  "wave_hot": "#f38a3c",
+  "progress": "#f37637",
+  "track": "#55383d",
+  "particles": ["#ff9a4a", "#ff7090", "#8aa0ff"],
+  "watermark": "#978ea4"
+}
